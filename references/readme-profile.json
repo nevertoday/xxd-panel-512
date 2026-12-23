@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 512｜Pitch-Black Mist Flare: keeps the photo and rebuilds its subject as a luminous mist silhouette on pitch black. Airbrush misting, diffused feathering and hard-edge fills form an outline-free glowing shadow pierced vertically by a sharp star-flare. Photo hues lock into a low-key achromatic base with stark contrast, reserving vivid colour strictly for the flare; cool, detached, enigmatic. Centred with base-only bottom bleed, golden-ratio weight, even margins and bare blanks. Top-left object, action or place title (any language; simplified Chinese if used) plus fresh readout archival codes, parameters, dates, arrows and English abbreviations, no sentimental lines. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-512 or asks for a mist silhouette, sharp star-flare or readout poster from a photo.",
+  "short_description": "黑底雾影星芒：把照片主体化为纯黑底上的发光雾影剪影，用一道亮色锐角星芒纵刺定焦",
+  "zh-CN": {
+    "name": "黑底雾影星芒",
+    "tagline": "把照片主体化为纯黑底上的发光雾影剪影，用一道亮色锐角星芒纵刺定焦。",
+    "look": "上半留着原照片，真实的摄影风貌、主体和现场光影都在。下半以纯黑负空间呈现先锋雾影平面，把照片主体提炼成发光剪影，采用喷枪雾化、漫射羽化与硬边平涂，让细长锐角星芒纵刺无轮廓的渗光柔影对撞定焦；色相跟着照片走，锁定极低调的大面积消色与强明暗对比，只在星芒处点缀高纯鲜亮色，透出冷峻、疏离而神秘的气氛。主体立在中轴骨架上，只有底部从下边出血，重心压在黄金分割点并靠微小文字非对称均衡；上、左、右留出清楚匀齐的页边距，图形和文字都不碰画边，下半的图文与留白大致相当并留隙，黑色空白处不添装饰。左上角标题取自照片里的具体物件、动作或地点，文字不限语种，用到中文时一律写简体；顶右及两侧散排每张另起的极小档案编号、参数、日期与斜箭头，不写感悟并辅以英文缩写陪衬，字样如仪器读数与规格签，形成冷冽的数字观感。",
+    "traits": [
+      "纯黑负空间发光雾影",
+      "喷枪雾化与漫射羽化",
+      "高纯锐角星芒纵刺",
+      "极低调消色强明暗对比",
+      "中轴底部出血与黄金重心",
+      "仪器读数与档案规格微字"
+    ],
+    "good": [
+      "轮廓利落、反差清楚的单人、侧影与动物：夜色里撑伞的人、逆光侧脸、暗底白猫、微光中的猫头鹰",
+      "透光、反光或自带亮点的物件与饮品：暗水里的水母、倒入杯中的气泡饮、玻璃棱镜、发光钨丝灯泡",
+      "形态干净的花朵、植物与自然物象：纯黑底上的白蝴蝶兰、马蹄莲、逆光蒲公英、孤立雪峰",
+      "夜色、暮光或暗背景下的孤立建筑与载具：星夜灯塔、雾夜木屋、暗海帆船、雾中车灯"
+    ],
+    "poor": [
+      "人群密集、背景杂乱或主体细碎分散、提炼不出单一中轴发光剪影的照片：大合影、繁杂集市、满幅街景",
+      "想保留明快高调、暖甜粉彩或满幅多色的照片，下半会锁成纯黑底大面积消色，只在星芒处点亮高纯鲜色",
+      "想画清晰描边轮廓、保留处处写实细节，或希望四边满版出血的需求（剪影无轮廓且仅底边出血，上左右须留匀齐页边）",
+      "想写抒情感悟句子、在黑色空白处加装饰图形，或用到中文时希望写成繁体的需求"
+    ]
+  },
+  "en": {
+    "name": "Pitch-Black Mist Flare",
+    "tagline": "Turns your subject into a glowing mist silhouette on pitch black, pierced by a vivid sharp star-flare.",
+    "look": "The upper half keeps the photograph in its true photographic look, with the subject, light and details intact. The lower half becomes an avant-garde mist-silhouette graphic set in pitch-black negative space, distilling the subject into a luminous silhouette built from soft-focus airbrush misting, diffused feathering and flat hard-edge fills, where an elongated sharp star-flare pierces the outline-free light-bleed shadow vertically to lock focus through stark contrast; hues follow the photo while holding an extreme low-key, predominantly achromatic base with stark light-dark contrast, reserving a vivid high-chroma colour strictly for the flare to convey a cool, detached and enigmatic mood. The subject anchors on a central vertical axis with only its base bleeding off the bottom edge, resting visual weight at the golden-ratio point counterbalanced asymmetrically by tiny lettering; clear, even margins frame the top, left and right with nothing touching those edges, while imagery and negative space stay roughly equal across the lower half with breathing gaps and bare empty areas free of ornament. A top-left title names a concrete object, action or place from the photo in any language, using simplified characters when Chinese appears, while the top-right and sides carry scattered tiny archival serial codes generated fresh for each photo, parameters, date stamps and diagonal arrows accompanied by brief English abbreviations and no sentimental lines, set like instrument readouts and spec tags for a stark digital aesthetic.",
+    "traits": [
+      "Pitch-black luminous mist silhouette",
+      "Airbrush misting and diffused feathering",
+      "Elongated sharp vivid star-flare",
+      "Extreme low-key achromatic contrast",
+      "Central axis and bottom-only bleed",
+      "Instrument-readout archival micro-text"
+    ],
+    "good": [
+      "Single people, profiles and animals with crisp outlines: someone under an umbrella at night, a backlit profile, a white cat on dark, a barn owl",
+      "Translucent, reflective or luminous objects and drinks: a jellyfish in dark water, sparkling drink pouring into a glass, a glass prism, a filament bulb",
+      "Clean-shaped flowers, plants and natural forms: white orchids on black, a calla lily, a backlit dandelion, a jagged snow peak",
+      "Solitary buildings and vehicles in night or low light: a lighthouse under stars, a cabin in snow, a dusk sailboat, headlights in fog"
+    ],
+    "poor": [
+      "Crowded frames, busy backgrounds or tiny scattered subjects that cannot condense into a single centred silhouette: large groups, packed markets, dense streets",
+      "Requests to keep bright high-key colours, soft pastels or full multi-colour scenes, since the lower half locks into a pitch-black achromatic base with vivid colour reserved strictly for the flare",
+      "Requests for crisp contour outlines, full photographic detail or full-bleed framing on every side, since the silhouette stays outline-free and misty and only the bottom edge bleeds",
+      "Requests for sentimental captions, decorative flourishes in the empty black space, or traditional Chinese characters"
+    ]
+  },
+  "ja": {
+    "name": "黒地の霧影と星芒",
+    "tagline": "写真の主体を真っ黒な地の光る霧影シルエットにし、鮮やかな鋭い星芒で縦に貫きます。",
+    "look": "上半分は元の写真のまま、写実的な見え方や被写体、その場の光と影がそのまま残ります。下半分は真っ黒な余白の中に置く前衛的な霧影グラフィックになり、写真の主体を発光するシルエットへ要約し、エアブラシの霧化、柔らかな拡散ぼかし、硬い縁の平塗りを合わせて、輪郭線のないにじむ光影を細長く鋭い星芒が縦に貫く対比で視線を定め、色相は写真に合わせつつ極端に低い明度の無彩色と強い明暗対比に抑え、鮮やかで純度の高い色は星芒だけに絞って、冷ややかで距離感のある神秘的な空気を伝えます。主体は中央の縦軸に据えて底辺だけを画面の下端へ裁ち落とし、重心を黄金比の点に置いて極小の文字で非対称に釣り合いを取り、上・左・右には揃った余白を残して図も文字も端に触れず、下半分の図像と余白をおおよそ同じ分量に保って空きに飾りを足しません。左上の見出しは写真に写る具体的な物、動作、場所から取り、言語は自由で中国語を使うときは簡体字とし、右上と両脇には写真ごとに新しく振る極小のアーカイブ番号、数値、日付、斜め矢印を短い英語略語と散らして感想は書かず、計器表示や仕様タグのような文字組みで冷冽なデジタル感に仕上げます。",
+    "traits": [
+      "真っ黒な地の発光霧影シルエット",
+      "エアブラシの霧化と柔らかなぼかし",
+      "鮮やかな鋭い星芒の縦貫",
+      "極低調の無彩色と強い明暗対比",
+      "中軸配置と下辺のみの裁ち落とし",
+      "計器表示・仕様タグ風の極小文字"
+    ],
+    "good": [
+      "輪郭がすっきりした単体の人物、横顔、動物：夜の傘を差す人、逆光の横顔、暗い地の白猫、夜間のフクロウ",
+      "透け感や反射、光の点がある物や飲み物：暗い海の水母、注がれる炭酸飲料、ガラスのプリズム、光る電球",
+      "形の明快な花や植物、自然のモチーフ：黒地の胡蝶蘭、カラーの花、逆光の綿毛、尖った雪峰",
+      "夜や薄明かりの中の孤立した建物と乗り物：星空の灯台、雪夜の小屋、夕暮れの帆船、霧の中のヘッドライト"
+    ],
+    "poor": [
+      "人混みや雑然とした背景、細かすぎる要素が散らばり、中央の単一シルエットへ要約しにくい写真：集合写真、混み合う市場、要素の多い街並み",
+      "明るく軽やかなパステル調や多色のにぎやかさを残したい場合（下半分は真っ黒な無彩色を基調とし、鮮やかな色は星芒だけに絞ります）",
+      "くっきりした輪郭線、細部まで写実的な描写、または四辺すべてへの裁ち落としを求める場合（輪郭なしでにじみ、裁ち落としは下辺だけです）",
+      "情緒的な感想文を入れたい、黒い空白に飾りを足したい、または中国語を繁体字にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "칠흑 안개와 별빛 섬광",
+    "tagline": "사진 속 주체를 칠흑 바탕 위 빛나는 안개 실루엣으로 바꾸고, 선명하고 날카로운 별빛 섬광으로 세로로 가릅니다.",
+    "look": "위쪽은 원래 사진 그대로여서 실제 촬영된 모습과 주체, 현장의 빛과 그림자가 온전히 남습니다. 아래쪽은 칠흑 같은 검은 여백 속에 놓인 전위적인 안개 실루엣 그래픽으로 바뀌며, 사진의 주체를 빛나는 실루엣으로 간추려 에어브러시 분무와 부드러운 번짐, 단단한 경계의 평칠을 함께 쓰고, 윤곽선 없이 빛이 스미는 부드러운 그림자를 가늘고 날카로운 별빛 섬광이 세로로 가로질러 강한 대비로 시선을 고정하며, 색상은 사진을 따르되 극도로 어두운 무채색과 뚜렷한 명암 대비를 바탕으로 선명한 고채도 색은 섬광에만 남겨 차갑고 거리감 있으며 신비로운 분위기를 전합니다. 주체는 가운데 세로축에 세우고 밑부분만 화면 아래 가장자리로 넘기며, 무게중심을 황금분할 지점에 두고 극소 문자로 비대칭 균형을 맞추며, 위·왼쪽·오른쪽에는 고르고 또렷한 여백을 두어 그림과 글자가 가장자리에 닿지 않고 아래쪽의 도판과 여백을 대략 비슷하게 유지하며 빈 검은 자리에는 장식을 더하지 않습니다. 왼쪽 위 제목은 사진 속 구체적인 사물이나 동작, 장소에서 따고 언어는 자유로우며 중국어를 쓸 때는 간체자만 사용하고, 오른쪽 위와 양옆에는 사진마다 새로 매기는 아주 작은 아카이브 번호, 수치, 날짜, 대각선 화살표를 짧은 영어 약어와 함께 흩어 놓되 감상 문구는 넣지 않아, 계기판 판독과 규격 태그 같은 글자꼴로 서늘한 디지털 인상을 완성합니다.",
+    "traits": [
+      "칠흑 여백 속 빛나는 안개 실루엣",
+      "에어브러시 분무와 부드러운 번짐",
+      "선명하고 날카로운 세로 별빛 섬광",
+      "극저조 무채색과 강한 명암 대비",
+      "중심축 배치와 하단 단일 블리드",
+      "계기판 판독·규격 태그식 극소 문자"
+    ],
+    "good": [
+      "윤곽이 또렷한 단일 인물, 옆모습, 동물: 밤거리에서 우산을 쓴 사람, 역광 옆모습, 어두운 바탕의 흰 고양이, 밤의 올빼미",
+      "투명하거나 빛이 반사되고 초점이 분명한 사물과 음료: 어두운 물속 해파리, 잔에 따르는 탄산음료, 유리 프리즘, 빛나는 필라멘트 전구",
+      "형태가 간결한 꽃과 식물, 자연 형상: 검은 바탕의 흰 호접란, 카라 꽃, 역광 민들레, 뾰족한 설산 봉우리",
+      "밤이나 어두운 배경 속 홀로 선 건물과 탈것: 별밤의 등대, 설야의 오두막, 해 질 녘 돛단배, 안개 속 자동차 전조등"
+    ],
+    "poor": [
+      "인파가 빽빽하거나 배경이 어수선하고 요소가 잘게 흩어져 가운데 하나의 실루엣으로 모으기 어려운 사진: 단체 사진, 복잡한 시장, 빽빽한 거리",
+      "밝고 화사한 파스텔 톤이나 알록달록한 다채로운 색감을 살려야 하는 사진(아래쪽은 칠흑 무채색을 바탕으로 선명한 색은 섬광에만 씁니다)",
+      "또렷한 외곽선, 사실적인 세부 묘사, 또는 사방 모두 가장자리까지 꽉 채우기를 원하는 경우(윤곽선 없이 번지며 아래쪽만 가장자리로 넘어갑니다)",
+      "감상적인 문구를 넣거나, 검은 빈 여백에 장식을 더하거나, 중국어를 번체자로 쓰고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "ظلّ ضبابي ووميض نجمي",
+    "tagline": "يحوّل عنصر صورتك إلى ظلّ ضبابي مضيء على سواد خالص، يخترقه عمودياً وميض نجمي حادّ وزاهٍ.",
+    "look": "يبقى النصف العلوي الصورة الأصلية بمظهرها الفوتوغرافي الحقيقي، بما فيها من موضوع وضوء وتفاصيل كما التُقطت. ويتحوّل النصف السفلي إلى تصميم ضبابي طليعي وسط فراغ سالب أسود خالص، يختزل عنصر الصورة في ظلّ مضيء يُبنى بالرشّ الضبابي الناعم وتلاشي الحواف المنتشر مع مساحات مسطّحة حادّة الحواف، حيث يخترق وميض نجمي مستطيل وحادّ الزوايا هذا الظلّ المضيء الخالي من الخطوط المحيطة عمودياً ليثبّت البؤرة بتباين صارخ؛ وتتبع الألوان الصورة مع تثبيت أرضية خافتة جداً شبه لا لونية وتباين قوي بين الضوء والظل، وحصر اللون الزاهي عالي التشبع في الوميض وحده لإيحاء بارد ومتباعد وغامض. يستقر الموضوع على محور رأسي وسطي وتمتدّ قاعدته وحدها خارج الحافة السفلية، بينما يرتكز الثقل البصري عند نقطة النسبة الذهبية في توازن غير متناظر تقابله نصوص بالغة الصغر، مع هوامش واضحة ومتساوية في الأعلى واليسار واليمين من دون أن يلامس أي عنصر الحواف، ويتقارب حجم الرسم والنص مع الفراغ في النصف السفلي مع فواصل للتنفس ومن دون إضافة أي زخارف في المساحات السوداء الفارغة. وفي أعلى اليسار يستقر عنوان مأخوذ من شيء أو حركة أو مكان محدّد في الصورة بأي لغة، وبالأحرف الصينية المبسّطة عند استعمال الصينية، بينما تتوزع في أعلى اليمين والجانبين أرقام أرشيف دقيقة تُنشأ من جديد لكل صورة مع معاملات وتواريخ وأسهم مائلة ترافقها اختصارات إنجليزية موجزة وبلا عبارات وجدانية، بحروف تشبه قراءات الأجهزة وبطاقات المواصفات في طابع رقمي صارم.",
+    "traits": [
+      "ظلّ ضبابي مضيء على سواد خالص",
+      "رشّ ضبابي ناعم وتلاشي الحواف",
+      "وميض نجمي حادّ وزاهٍ يخترق عمودياً",
+      "إضاءة خافتة شبه لا لونية وتباين قوي",
+      "محور وسطي وامتداد من الحافة السفلية فقط",
+      "نصوص أرشيف دقيقة بطابع قراءات الأجهزة"
+    ],
+    "good": [
+      "أشخاص أو ملامح جانبية أو حيوانات بمحيط واضح: شخص يحمل مظلة ليلاً، وجه جانبي بإضاءة خلفية، قطة بيضاء على خلفية داكنة، بومة ليلية",
+      "أشياء ومشروبات شفافة أو عاكسة أو مضيئة: قنديل بحر في ماء معتم، مشروب فوار يُسكب في كأس، منشور زجاجي، مصباح متوهج",
+      "أزهار ونباتات وتكوينات طبيعية واضحة الشكل: زهور أوركيد بيضاء على الأسود، زنبقة كالا، هندباء بإضاءة خلفية، قمة جبلية ثلجية",
+      "مبانٍ ومركبات منفردة ليلاً أو في ضوء خافت: منارة تحت النجوم، كوخ وسط الثلج ليلاً، مركب شراعي عند الغسق، أضواء سيارة في الضباب"
+    ],
+    "poor": [
+      "المشاهد المزدحمة أو الخلفيات الفوضوية أو العناصر الدقيقة المتناثرة التي لا تُختزل في ظلّ وسطي واحد: صور جماعية كبيرة، أسواق مكتظة، شوارع مزدحمة",
+      "الصور التي يُراد فيها إبقاء الألوان الزاهية الفاتحة أو الباستيل الناعم أو تعدد الألوان، إذ يستقر النصف السفلي على سواد شبه لا لوني ويبقى اللون الزاهي للوميض وحده",
+      "طلب خطوط محيطية واضحة أو تفاصيل فوتوغرافية كاملة أو امتداد الصورة حتى الحواف الأربع، فالظلّ ضبابي بلا محيط والامتداد من الحافة السفلية وحدها",
+      "طلب عبارات وجدانية عاطفية، أو إضافة زخارف في المساحات السوداء الفارغة، أو استعمال الأحرف الصينية التقليدية"
+    ]
+  }
+}
